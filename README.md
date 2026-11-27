@@ -60,7 +60,7 @@
 38. [keyviz](https://github.com/mulaRahul/keyviz)：鼠标键盘按键可视化。
 39. Kleopatra：文件加解密（相当于 Linux 下的 GPG）
 40. [Listary](https://www.listary.com/download)：文件快速搜索（个人觉得比 everything 好用）
-41. [LiteMonitor](https://github.com/Diorser/LiteMonitor)：电脑硬件资源（CPU、RAM 等）监控软件。
+41. [LiteMonitor](https://github.com/Diorser/LiteMonitor)/[Pulse](https://pulse.egoist.dev/)：电脑硬件资源（CPU、RAM 等）监控软件。
 42. [MFCMouseEffect](https://github.com/sqmw/MFCMouseEffect)：鼠标炫酷特效。
 43. [Microsoft .Net AIO](https://www.mefcl.com/microsoft-net-packages-aio.html)：微软 .Net 运行库合集离线安装包。【几乎所有的 .Net 版本全都集合在了一块】
 44. [MobaXterm](https://mobaxterm.mobatek.net/)/SecureCRTPortable/[Xterminal](https://www.xterminal.cn/)/[Netcatty](https://github.com/binaricat/Netcatty)：远程终端管理器 👍
@@ -74,53 +74,55 @@
 52. [Privexec](https://github.com/M2Team/Privexec)：类似于 sudo 一样，支持以指定的用户身份去运行程序。
 53. [Proxifier](https://www.proxifier.com/)：分应用代理 👍
 54. PuloversMacroCreator：基于 AutoHotkey 语言的宏录制器。
-55. [Pycharm Community ](https://www.jetbrains.com/zh-cn/pycharm/download/other.html)：针对 Python 编程的智能 IDE。
-56. [QTTabBar](http://qttabbar.wikidot.com/)：资源管理器强化扩展
-57. [QuickLook](https://github.com/QL-Win/QuickLook)：快速预览所支持文件的内容（基本上常见的文件均支持）
-58. [RaiDrive](https://www.raidrive.com/zh-Hans/)：云存储本地挂载（类似于 windows 磁盘映射，但这个支持的存储类型丰富）
-59. Recuva：文件误删恢复工具。
-60. RegWorkshop：注册表管理器
-61. [Sandboxie](https://sandboxie-plus.com/)：软件沙盘（相比于打开虚拟机来测试来路不明的软件来说这个更轻便）
-62. [Scoop](https://github.com/ScoopInstaller/Scoop)/Choco/Winget：Windows 命令行包管理器。（winget 可配合 https://winstall.app/ 实现一键批量安装）👍
-63. [Screego](https://github.com/screego/server)：基于浏览器的远程桌面共享。
-64. [ScreenToGif](https://www.screentogif.com/)：Gif 动画录制工具
-65. ShanaeEcoder：视频压制软件（又称 FFmpeg 最强套壳）
-66. [ShareX](https://getsharex.com/)：截图录屏
-67. Shimeji/[BongoCat](https://github.com/ayangweb/BongoCat)/[Mate-Engine](https://github.com/shinyflvre/Mate-Engine)：PC 桌面宠物
-68. smartpackager：将需要多次点击安装的 exe 安装包直接转换为点击一次即安装的 msi 安装格式
-69. Stardock_Fences_v4.12：桌面文件整理
-70. [Stretchly](https://github.com/hovancik/stretchly)/Lris Pro：久坐休息提醒。
-71. [SwitchHosts](https://switchhosts.app/zh)：快速切换系统 hosts 源
-72. [SyncTrayzor](https://github.com/canton7/SyncTrayzor)：跨设备文件同步工具（区别于常规的云端存储同步，工作方式类似于去中心化的 P2P 技术，最重要的是适用于局域网或互联网的网络环境。配合安卓客户端 Syncthing 可实现手机电脑文件随时同步的效果）👍
-73. [systeminformer](https://github.com/winsiderss/systeminformer)：功能更强的任务管理器 👍
-74. [tiny-rdm](https://github.com/tiny-craft/tiny-rdm)：一个轻量且现代化的 Redis 客户端。
-75. [ToolsFx](https://github.com/Leon406/ToolsFx)：密码学工具箱
-76. [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor)：网速监控悬浮显示（除了监视网速外，插件功能还支持天气、任务栏小说阅读功能）
-77. [Treesize](https://treesize.cn/)/WizTree：磁盘空间分析
-78. [Typora-Unlocker](https://github.com/743859910/Typora)：Typora 破解器。
-79. [typora_plugin](https://github.com/obgnail/typora_plugin)：Typora 功能强化插件。👍
-80. [Ventoy](https://www.ventoy.net/cn/index.html)：U 盘启动制作工具（配合优启通、微 PE 等 PE ISO 镜像，可以实现通过一个 U 盘进入多个 PE 环境的效果，进而随意选择自己喜爱的 PE 环境进行系统的安装）👍
-81. [Vfox](https://github.com/version-fox/vfox)：跨平台版本版本管理器（支持众多常见的 SDK，如 java、python、dotnet 等）
-82. [Vimo Rebinder](https://kqdssheng.lanzoub.com/io2Kr39ex63e)：快捷键管理器。
-83. [VirtualBrowser](https://github.com/Virtual-Browser/VirtualBrowser)：免登录、支持插件管理的指纹浏览器。
-84. [VLC](https://www.videolan.org/)：媒体播放器（支持功能插件扩展）
-85. VMWare Workstation Pro：虚拟机（感觉比 Virtual Box 好用）
-86. [Vnt](https://github.com/lbl8603/vnt)/[tailscale](https://github.com/tailscale/tailscale)：异地组网、内网穿透工具（配合 chisel 可更高效的实现 ip 转发、端口映射功能）👍
-87. [VSCode](https://code.visualstudio.com/download)：支持多语言编程的 IDE。【注：针对 BASH 编程的插件：Shell Syntax、shellman、shell-format、ShellCheck。】
-88. [Winhance](https://winhance.net/)：Windows 体验增强工具集。
-89. [Windhawk](https://github.com/ramensoftware/windhawk)/[Rainmeter](https://www.rainmeter.net/)/[Seelen-UI](https://github.com/eythaann/Seelen-UI)：可自定义 Windows 界面布局或显示功能。
-90. [WinMerge](https://winmerge.org/?lang=zh_cn)：文本文件差异对比工具。
-91. [WinPython](https://github.com/winpython/winpython)：便携版 python IDE 编写调试环境
-92. [WSAppBak](https://github.com/Wapitiii/WSAppBak)：微软应用商店付费软件破解器。
-93. [WSLUI](https://wsl-ui.octasoft.co.uk/)/[wsl-dashboard](https://github.com/owu/wsl-dashboard)：WSL 图形化管理面板。
-94. Wsusoffline：Windows 系统离线升级（特殊情况下可能会用到）
-95. [zRenamer](https://abc100.net/854/)：文件批量改名。
-96. 代理批量检测工具/[unfx-proxy-checker](https://github.com/openproxyspace/unfx-proxy-checker)：代理 IP 有效性批量检测工具。
-97. 坚果云：跨设备文件同步共享（支持 WebDAV，算是国内外云盘中支持 WebDAV 最好的）👍
-98. 方方格子/iSlide/小恐龙公文排版助手：Office 办公三件套强化插件。
-99. [格式工厂](http://pcfreetime.com/formatfactory/CN/download.html)：功能全面的格式转换器（支持转换几乎所有主流的多媒体文件格式）
-100. [科来网络分析系统](https://www.colasoft.com.cn/downloads/csnas)：相当于 wireshark 抓包工具的补充，wireshark 只能读、分析数据包，而这款软件却支持分析、编辑数据包。
-101. **----- 以下为临时未排版应用 -----**
+55. [pulse](https://pulse.egoist.dev/)：一个炫酷的资源监控面板。
+56. [Pycharm Community ](https://www.jetbrains.com/zh-cn/pycharm/download/other.html)：针对 Python 编程的智能 IDE。
+57. [QTTabBar](http://qttabbar.wikidot.com/)：资源管理器强化扩展
+58. [QuickLook](https://github.com/QL-Win/QuickLook)：快速预览所支持文件的内容（基本上常见的文件均支持）
+59. [RaiDrive](https://www.raidrive.com/zh-Hans/)：云存储本地挂载（类似于 windows 磁盘映射，但这个支持的存储类型丰富）
+60. Recuva：文件误删恢复工具。
+61. RegWorkshop：注册表管理器
+62. [Sandboxie](https://sandboxie-plus.com/)：软件沙盘（相比于打开虚拟机来测试来路不明的软件来说这个更轻便）
+63. [Scoop](https://github.com/ScoopInstaller/Scoop)/Choco/Winget：Windows 命令行包管理器。（winget 可配合 https://winstall.app/ 实现一键批量安装）👍
+64. [scrcpy-helper](https://github.com/rockbenben/scrcpy-helper)/[escrcpy](https://github.com/viarotel-org/escrcpy)/[QtScrcpy](https://github.com/barry-ran/QtScrcpy)：手机投屏神器 scrcpy 的图形化界面。
+65. [Screego](https://github.com/screego/server)：基于浏览器的远程桌面共享。
+66. [ScreenToGif](https://www.screentogif.com/)：Gif 动画录制工具
+67. ShanaeEcoder：视频压制软件（又称 FFmpeg 最强套壳）
+68. [ShareX](https://getsharex.com/)：截图录屏
+69. Shimeji/[BongoCat](https://github.com/ayangweb/BongoCat)/[Mate-Engine](https://github.com/shinyflvre/Mate-Engine)：PC 桌面宠物
+70. smartpackager：将需要多次点击安装的 exe 安装包直接转换为点击一次即安装的 msi 安装格式
+71. Stardock_Fences_v4.12：桌面文件整理
+72. [Stretchly](https://github.com/hovancik/stretchly)/Lris Pro：久坐休息提醒。
+73. [SwitchHosts](https://switchhosts.app/zh)：快速切换系统 hosts 源
+74. [SyncTrayzor](https://github.com/canton7/SyncTrayzor)：跨设备文件同步工具（区别于常规的云端存储同步，工作方式类似于去中心化的 P2P 技术，最重要的是适用于局域网或互联网的网络环境。配合安卓客户端 Syncthing 可实现手机电脑文件随时同步的效果）👍
+75. [systeminformer](https://github.com/winsiderss/systeminformer)：功能更强的任务管理器 👍
+76. [tiny-rdm](https://github.com/tiny-craft/tiny-rdm)：一个轻量且现代化的 Redis 客户端。
+77. [ToolsFx](https://github.com/Leon406/ToolsFx)：密码学工具箱
+78. [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor)：网速监控悬浮显示（除了监视网速外，插件功能还支持天气、任务栏小说阅读功能）
+79. [Treesize](https://treesize.cn/)/WizTree：磁盘空间分析
+80. [Typora-Unlocker](https://github.com/743859910/Typora)：Typora 破解器。
+81. [typora_plugin](https://github.com/obgnail/typora_plugin)：Typora 功能强化插件。👍
+82. [Ventoy](https://www.ventoy.net/cn/index.html)：U 盘启动制作工具（配合优启通、微 PE 等 PE ISO 镜像，可以实现通过一个 U 盘进入多个 PE 环境的效果，进而随意选择自己喜爱的 PE 环境进行系统的安装）👍
+83. [Vfox](https://github.com/version-fox/vfox)：跨平台版本版本管理器（支持众多常见的 SDK，如 java、python、dotnet 等）
+84. [Vimo Rebinder](https://kqdssheng.lanzoub.com/io2Kr39ex63e)：快捷键管理器。
+85. [VirtualBrowser](https://github.com/Virtual-Browser/VirtualBrowser)：免登录、支持插件管理的指纹浏览器。
+86. [VLC](https://www.videolan.org/)：媒体播放器（支持功能插件扩展）
+87. VMWare Workstation Pro：虚拟机（感觉比 Virtual Box 好用）
+88. [Vnt](https://github.com/lbl8603/vnt)/[tailscale](https://github.com/tailscale/tailscale)/[headscale](https://github.com/juanfont/headscale)：异地组网、内网穿透工具（配合 chisel 可更高效的实现 ip 转发、端口映射功能）👍
+89. [VSCode](https://code.visualstudio.com/download)：支持多语言编程的 IDE。【注：针对 BASH 编程的插件：Shell Syntax、shellman、shell-format、ShellCheck。】
+90. [Winhance](https://winhance.net/)：Windows 体验增强工具集。
+91. [Windhawk](https://github.com/ramensoftware/windhawk)/[Rainmeter](https://www.rainmeter.net/)/[Seelen-UI](https://github.com/eythaann/Seelen-UI)：可自定义 Windows 界面布局或显示功能。
+92. [WinMerge](https://winmerge.org/?lang=zh_cn)：文本文件差异对比工具。
+93. [WinPython](https://github.com/winpython/winpython)：便携版 python IDE 编写调试环境
+94. [WSAppBak](https://github.com/Wapitiii/WSAppBak)：微软应用商店付费软件破解器。
+95. [WSLUI](https://wsl-ui.octasoft.co.uk/)/[wsl-dashboard](https://github.com/owu/wsl-dashboard)：WSL 图形化管理面板。
+96. Wsusoffline：Windows 系统离线升级（特殊情况下可能会用到）
+97. [zRenamer](https://abc100.net/854/)：文件批量改名。
+98. 代理批量检测工具/[unfx-proxy-checker](https://github.com/openproxyspace/unfx-proxy-checker)：代理 IP 有效性批量检测工具。
+99. 坚果云：跨设备文件同步共享（支持 WebDAV，算是国内外云盘中支持 WebDAV 最好的）👍
+100. 方方格子/iSlide/小恐龙公文排版助手：Office 办公三件套强化插件。
+101. [格式工厂](http://pcfreetime.com/formatfactory/CN/download.html)：功能全面的格式转换器（支持转换几乎所有主流的多媒体文件格式）
+102. [科来网络分析系统](https://www.colasoft.com.cn/downloads/csnas)：相当于 wireshark 抓包工具的补充，wireshark 只能读、分析数据包，而这款软件却支持分析、编辑数据包。
+103. **----- 以下为临时未排版应用 -----**
 
 ### **Linux 类**
 
@@ -238,25 +240,26 @@
 8. [Chrome-Devtools](https://github.com/ChromeDevTools/chrome-devtools-mcp)：可以与 Chrome 开发工具进行交互，让其进行分析、抓包、重制包等操作。【MCP】
 9. [CLI-Anything](https://github.com/HKUDS/CLI-Anything/tree/main/hermes-skill)：可以让所有软件都能被 Agent 驱动，就像是一个可以批量生产 mcp server 的工厂。【Skills】👍
 10. [CSV Editor](https://github.com/santoshray02/csv-editor)：对 CSV 文件进行分析与编辑。【MCP】
-11. [Docker](https://github.com/ckreiling/mcp-server-docker)：与 Docker 容器进行交互。【MCP】
-12. [Drawio](https://github.com/jgraph/drawio-mcp)：流程图、架构图、网络拓扑图绘制工具。【MCP】
-13. [Exa](https://github.com/exa-labs/exa-mcp-server)：可以与 exa 这个强大的 Web 搜索引擎进行交互。【MCP】
-14. [excalidraw-diagram](https://github.com/coleam00/excalidraw-diagram-skill)：用自然语言手绘流程图/架构图。【Skills】
-15. [Excel](https://github.com/haris-musa/excel-mcp-server)：在没有 office 环境的情况下，也能与 excel 表格进行交互。【MCP】
-16. [Everything-Search](https://github.com/mamertofabian/mcp-everything-search)：支持与 Windows 下的 Everything 或 Linux 下的 locate 联动，以方便更快速的搜索本机文件。【MCP】
-17. [GitHub](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/github)：与 GitHub 仓库进行交互。【MCP】
-18. [HexStrike-AI](https://github.com/0x4m4/hexstrike-ai)：与 kali 系统的 150 多个网络安全工具进行交互，自动化整个渗透测试流程。【MCP】
-19. [humanize-zh](https://clawhub.ai/bbintom123321-lab/humanize-zh)：中文去 AI 味。【Skills】
-20. [Kami](https://github.com/tw93/Kami)：适合 AI 时代的排版设计系统，让文档更清晰好读，也容易记住。【Skills】
-21. [last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn)：最近30天热点信息罗列报告。【Skills】
-22. [mem0](https://agentrush.mem0.ai/)：Agent 记忆云端存储。【[MCP](https://docs.mem0.ai/platform/mem0-mcp)】
-23. [MySQL](https://github.com/designcomputer/mysql_mcp_server)：与 MySQL 数据库进行完全交互。【MCP】
-24. [Playwright](https://github.com/microsoft/playwright-mcp)：与浏览器自动化交互。【MCP】【注：默认情况下，打开的浏览器是一个没有会话登录状态的浏览器，但可配合插件[Playwright Extension](https://chromewebstore.google.com/detail/playwright-extension/mmlmfjhmonkocbjadbfplnigmagldckm) 实现对浏览器的有状态操作。】
-25. [SSH](https://github.com/classfang/ssh-mcp-server)：与 SSH 进行交互（偏 Linux 系统）。【MCP】
-26. [Windows CLI](https://github.com/SimonB97/win-cli-mcp-server)：与 Windows 系统的 Shell 进行命令交互。【MCP】
-27. [Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP)：让 AI 分析 pcap 数据包的内容。【MCP】
-28. [WSL-exec](https://github.com/spences10/mcp-wsl-exec)：与 WSL 中的系统进行交互。【MCP】
-29. [wx4py](http://github.com/claw-codes/wx4py)：微信4.x自动化机器人。【Skills】
+11. [destructive_command_guard](https://github.com/Dicklesworthstone/destructive_command_guard)：危险命令执行审计，防止 AI Agent 造成重大损失。【扩展】
+12. [Docker](https://github.com/ckreiling/mcp-server-docker)：与 Docker 容器进行交互。【MCP】
+13. [Drawio](https://github.com/jgraph/drawio-mcp)：流程图、架构图、网络拓扑图绘制工具。【MCP】
+14. [Exa](https://github.com/exa-labs/exa-mcp-server)：可以与 exa 这个强大的 Web 搜索引擎进行交互。【MCP】
+15. [excalidraw-diagram](https://github.com/coleam00/excalidraw-diagram-skill)：用自然语言手绘流程图/架构图。【Skills】
+16. [Excel](https://github.com/haris-musa/excel-mcp-server)：在没有 office 环境的情况下，也能与 excel 表格进行交互。【MCP】
+17. [Everything-Search](https://github.com/mamertofabian/mcp-everything-search)：支持与 Windows 下的 Everything 或 Linux 下的 locate 联动，以方便更快速的搜索本机文件。【MCP】
+18. [GitHub](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/github)：与 GitHub 仓库进行交互。【MCP】
+19. [HexStrike-AI](https://github.com/0x4m4/hexstrike-ai)：与 kali 系统的 150 多个网络安全工具进行交互，自动化整个渗透测试流程。【MCP】
+20. [humanize-zh](https://clawhub.ai/bbintom123321-lab/humanize-zh)：中文去 AI 味。【Skills】
+21. [Kami](https://github.com/tw93/Kami)：适合 AI 时代的排版设计系统，让文档更清晰好读，也容易记住。【Skills】
+22. [last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn)：最近30天热点信息罗列报告。【Skills】
+23. [mem0](https://agentrush.mem0.ai/)：Agent 记忆云端存储。【[MCP](https://docs.mem0.ai/platform/mem0-mcp)】
+24. [MySQL](https://github.com/designcomputer/mysql_mcp_server)：与 MySQL 数据库进行完全交互。【MCP】
+25. [Playwright](https://github.com/microsoft/playwright-mcp)：与浏览器自动化交互。【MCP】【注：默认情况下，打开的浏览器是一个没有会话登录状态的浏览器，但可配合插件[Playwright Extension](https://chromewebstore.google.com/detail/playwright-extension/mmlmfjhmonkocbjadbfplnigmagldckm) 实现对浏览器的有状态操作。】
+26. [SSH](https://github.com/classfang/ssh-mcp-server)：与 SSH 进行交互（偏 Linux 系统）。【MCP】
+27. [Windows CLI](https://github.com/SimonB97/win-cli-mcp-server)：与 Windows 系统的 Shell 进行命令交互。【MCP】
+28. [Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP)：让 AI 分析 pcap 数据包的内容。【MCP】
+29. [WSL-exec](https://github.com/spences10/mcp-wsl-exec)：与 WSL 中的系统进行交互。【MCP】
+30. [wx4py](http://github.com/claw-codes/wx4py)：微信4.x自动化机器人。【Skills】
 
 > 注意：（1）MCP Server 的部署方式有 **本地部署** 和 **远端部署**，http 类型的一般都属于远端部署，需要使用 npm、uv 等命令启动的均是本地部署。（2）uv 在加载命令不成功的情况下，可以先在本地 shell 使用 pip 进行安装，然后再加载 MCP 便可成功。（3）某些 MCP Server 可能还需要额外使用 conf 配置文件，于是便要在 mcp.json 中指定路径，Windows 路径需要使用反斜杠转义，否则会产生异常。
 
@@ -264,45 +267,46 @@
 
 1. AdGuard 广告拦截器：广告拦截器【Firefox/Chrome】
 2. Aria2 Explorer：Aria2 管理器 GUI 前端。【Chrome】
-3. BewlyBewly：Bilibili 主页面调整【Firefox/Chrome】
-4. Black Menu for Google：谷歌全家桶应用直达【Firefox/Chrome】
-5. Cookie Quick Manager：Cookie 管理【Firefox】
-6. Country Flags & IP Whois：显示当前网站服务器位置的国旗【Chrome】
-7. Dark Reader：护眼【Firefox】
-8. Emoji：Emoji（在论坛发言、评论时，加个表情）【Firefox/Chrome】
-9. Enhancer for YouTube：YouTube 增强【Firefox】
-10. Evernote Web Clipper：网页剪藏（印象笔记）【Firefox/Chrome】
-11. Firefox Multi-Account Containers：账户多开（俗称马甲）【Firefox】
-12. Flagfox：显示当前网站服务器位置的国旗【Firefox】
-13. floccus/konode：跨浏览器书签同步（配合坚果云的 WebDAV 功能）【Firefox/Chrome】👍
-14. Funnel Search：谷歌搜索高级语法整合器【Chrome】
-15. Imagus/浮图秀/Hover Zoom+：图片放大查看【Firefox/Chrome】
-16. KeePass Tusk：网站账户密码自动填充（不过目前浏览器本身都已支持记住密码）【Firefox】
-17. Listen 1：音乐播放器（多种音乐源聚合）【Firefox/Chrome】
-18. Page Agent Ext：AI 驱动的浏览器自动化助手，用自然语言控制网页。【Chrome】
-19. Pinbox：跨平台收藏【Firefox/Chrome】
-20. Readwise Highlighter：可高亮注释的网页保存稍后阅读（类似于火狐自带的 Pocket，但这个体验更好）【Firefox】👍
-21. RSS Feed Reader：RSS 订阅器（支持账号登录，体验较好，但需代理）【Firefox/Chrome】👍
-22. Screenity：屏幕录像和标注工具【Chrome】
-23. Selenium IDE：记录/重放与网站的交互过程（即网页操作自动化-宏录制）【Firefox】
-24. Similer Sites：相似网站发现【Firefox/Chrome】
-25. SingleFile：离线保存网页（支持注释/标记/编辑网页然后保存）【Firefox/Chrome】👍
-26. Smart TOC：自动生成目录（对于阅读文章很有帮助）【Firefox/Chrome】👍
-27. SmoothScroll：让网页上下滚动更加丝滑。
-28. Tab Session Manager：标签页会话管理（收起之后可以供日后查看或浏览器再次打开时查看）【Firefox/Chrome】👍
-29. Tampermonkey：userscript 脚本管理器【Firefox/Chrome】👍
-30. User-Agent Switcher and Manager：浏览器 UA 切换（解决某些网站非要使用 IE/Chrome 浏览器的限制）【Firefox】
-31. Video DownloadHelper：网页视频资源嗅探下载【Firefox】
-32. Video Screenshot：网页视频截屏。【Chrome】
-33. VivaldiFox：浏览器主题可动态变化（每切换一个网页标签，浏览器主题配色均会跟随网站的主体颜色发生变化）【Firefox】👍
-34. Voyager：可以增强 ChatGPT、Gemini 等 AI 聊天功能的工具箱。
-35. ZeroOmega：切换代理（在不同网站之间使用不同的代理）【Firefox/Chrome】👍
-36. 扩展管理器：一键管理扩展（很智能）【Chrome】👍
-37. 猫抓：网页媒体嗅探工具（用来抓取 m3u8 链接，配合 N_m3u8DL-CLI 下载简直完美）【Firefox/Chrome】👍
-38. 网页更新提醒：监控并记录网页内容变化，有更新立即通知。【Firefox】
-39. 翻译网页：全文翻译【Firefox】
-40. 记事本-在线上：浏览器中的记事本【Chrome】👍
-41. 网费很贵：上网时间统计。【Chrome】
+3. [Better History](https://chromewebstore.google.com/detail/better-history-manage-exp/egehpkpgpgooebopjihjmnpejnjafefi)：浏览器历史记录管理工具。【Chrome】
+4. BewlyBewly：Bilibili 主页面调整【Firefox/Chrome】
+5. Black Menu for Google：谷歌全家桶应用直达【Firefox/Chrome】
+6. Cookie Quick Manager：Cookie 管理【Firefox】
+7. Country Flags & IP Whois：显示当前网站服务器位置的国旗【Chrome】
+8. Dark Reader：护眼【Firefox】
+9. Emoji：Emoji（在论坛发言、评论时，加个表情）【Firefox/Chrome】
+10. Enhancer for YouTube：YouTube 增强【Firefox】
+11. Evernote Web Clipper：网页剪藏（印象笔记）【Firefox/Chrome】
+12. Firefox Multi-Account Containers：账户多开（俗称马甲）【Firefox】
+13. Flagfox：显示当前网站服务器位置的国旗【Firefox】
+14. floccus/konode：跨浏览器书签同步（配合坚果云的 WebDAV 功能）【Firefox/Chrome】👍
+15. Funnel Search：谷歌搜索高级语法整合器【Chrome】
+16. Imagus/浮图秀/Hover Zoom+：图片放大查看【Firefox/Chrome】
+17. KeePass Tusk：网站账户密码自动填充（不过目前浏览器本身都已支持记住密码）【Firefox】
+18. Listen 1：音乐播放器（多种音乐源聚合）【Firefox/Chrome】
+19. Page Agent Ext：AI 驱动的浏览器自动化助手，用自然语言控制网页。【Chrome】
+20. Pinbox：跨平台收藏【Firefox/Chrome】
+21. Readwise Highlighter：可高亮注释的网页保存稍后阅读（类似于火狐自带的 Pocket，但这个体验更好）【Firefox】👍
+22. RSS Feed Reader：RSS 订阅器（支持账号登录，体验较好，但需代理）【Firefox/Chrome】👍
+23. Screenity：屏幕录像和标注工具【Chrome】
+24. Selenium IDE：记录/重放与网站的交互过程（即网页操作自动化-宏录制）【Firefox】
+25. Similer Sites：相似网站发现【Firefox/Chrome】
+26. SingleFile：离线保存网页（支持注释/标记/编辑网页然后保存）【Firefox/Chrome】👍
+27. Smart TOC：自动生成目录（对于阅读文章很有帮助）【Firefox/Chrome】👍
+28. SmoothScroll：让网页上下滚动更加丝滑。
+29. Tab Session Manager：标签页会话管理（收起之后可以供日后查看或浏览器再次打开时查看）【Firefox/Chrome】👍
+30. Tampermonkey：userscript 脚本管理器【Firefox/Chrome】👍
+31. User-Agent Switcher and Manager：浏览器 UA 切换（解决某些网站非要使用 IE/Chrome 浏览器的限制）【Firefox】
+32. Video DownloadHelper：网页视频资源嗅探下载【Firefox】
+33. Video Screenshot：网页视频截屏。【Chrome】
+34. VivaldiFox：浏览器主题可动态变化（每切换一个网页标签，浏览器主题配色均会跟随网站的主体颜色发生变化）【Firefox】👍
+35. Voyager：可以增强 ChatGPT、Gemini 等 AI 聊天功能的工具箱。
+36. ZeroOmega：切换代理（在不同网站之间使用不同的代理）【Firefox/Chrome】👍
+37. 扩展管理器：一键管理扩展（很智能）【Chrome】👍
+38. 猫抓：网页媒体嗅探工具（用来抓取 m3u8 链接，配合 N_m3u8DL-CLI 下载简直完美）【Firefox/Chrome】👍
+39. 网页更新提醒：监控并记录网页内容变化，有更新立即通知。【Firefox】
+40. 翻译网页：全文翻译【Firefox】
+41. 记事本-在线上：浏览器中的记事本【Chrome】👍
+42. 网费很贵：上网时间统计。【Chrome】
 
 ### **油猴脚本类**
 
